@@ -1,0 +1,12 @@
+# Ambiente virtual e cache do Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Saídas do crawler
+resultado.json
+resultado.csv
+
+# Segredos
+.env
